@@ -181,7 +181,7 @@ def find_submit(
 ) -> dict | None:
     """Pick the submit button; `form` is the form index of the field just filled.
 
-    Text scoring is English-only, so on other-language pages a header search
+    Text scoring knows only a few languages, so on other pages a header search
     button ties with the real one; the field's own form breaks that tie.
     """
     candidates: list[tuple[int, dict]] = []
