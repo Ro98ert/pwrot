@@ -87,14 +87,14 @@ class TestLoginFields(unittest.TestCase):
         elements = [
             el(0, tag="button", type="submit", text="Căutare", form=0),
             el(1, type="password", name="Password", form=1),
-            el(2, tag="button", type="submit", text="Autentificare", form=1),
+            el(2, tag="button", type="submit", text="Intrare", form=1),
         ]
         self.assertEqual(heuristics.find_submit(elements, form=1)["id"], 2)
 
     def test_submit_without_form_hint_keeps_page_order(self):
         elements = [
             el(0, tag="button", type="submit", text="Căutare", form=0),
-            el(2, tag="button", type="submit", text="Autentificare", form=1),
+            el(2, tag="button", type="submit", text="Intrare", form=1),
         ]
         self.assertEqual(heuristics.find_submit(elements)["id"], 0)
 
