@@ -210,9 +210,7 @@ def find_submit(elements: list[dict], prefer: str | None = None) -> dict | None:
             score += 4
         if prefer and re.search(prefer, hay, re.I):
             score += 6
-        if re.search(
-            r"google|apple|facebook|microsoft|github|\bsso\b|continue with|sign in with", hay
-        ):
+        if re.search(r"google|apple|facebook|microsoft|github|\bsso\b|continue with|sign in with", hay):
             score -= 12
         if "cancel" in hay or "back" in hay:
             score -= 5
